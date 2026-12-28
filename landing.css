@@ -67,6 +67,10 @@ h2 { font-size: clamp(38px, 4.7vw, 72px); line-height: 1.05; letter-spacing: -0.
 .hero picture { display: block; max-width: 1240px; margin: clamp(44px, 4.4vw, 64px) auto 0; }
 .hero picture img { margin: 0 auto; }
 
+.note { max-width: calc(34em + var(--gutter) * 2); margin: var(--gap) auto 0; padding: 0 var(--gutter); }
+.note h2 { font-size: clamp(28px, 2.6vw, 40px); letter-spacing: -0.024em; }
+.note p { margin: 1em 0 0; color: var(--soft); line-height: 1.5; text-wrap: pretty; }
+
 .live {
   display: grid;
   gap: clamp(40px, 5vw, 80px);
